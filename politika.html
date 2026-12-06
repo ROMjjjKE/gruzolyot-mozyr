@@ -1,0 +1,141 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Политика конфиденциальности — «ГрузоЛёт»</title><meta name="description" content="Политика в отношении обработки персональных данных сайта ООО «ГрузоЛёт», Мозырь.">
+<meta property="og:title" content="Политика конфиденциальности — «ГрузоЛёт»"><meta property="og:description" content="Политика в отношении обработки персональных данных сайта ООО «ГрузоЛёт», Мозырь.">
+<meta property="og:type" content="website"><meta name="theme-color" content="#FFB703">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFF9F0;--ink:#1D2433;--ink2:#5A6472;--sun:#FFB703;--coral:#FF6B4A;--sky:#2E86C1;--line:#EFE3D2}
+
+.hero{position:relative;overflow:hidden;border-radius:0 0 34px 34px}
+.hero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero__sc{position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,26,38,.9) 0%,rgba(20,26,38,.72) 42%,rgba(20,26,38,.2) 100%)}
+.hero__in{position:relative;z-index:1;padding:clamp(38px,7vw,84px) 0 clamp(72px,9vw,110px);color:#fff}
+.kick{display:inline-flex;align-items:center;gap:9px;background:rgba(255,183,3,.95);color:#2A1F00;border-radius:999px;padding:8px 15px;font:700 12.5px/1 'Inter';letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(31px,5.2vw,60px);margin:18px 0 16px;max-width:16em;color:#fff}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.lead{font-size:clamp(16px,1.6vw,19.5px);color:#EFE7DA;max-width:34em}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero__cta .btn--ghost{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+.badges{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:-56px 0 0}
+.badge{background:#fff;border-radius:20px;padding:18px 20px;box-shadow:0 14px 30px rgba(29,36,51,.1)}
+.badge b{display:block;font-family:'Comfortaa',sans-serif;font-size:22px;line-height:1.1;margin-bottom:5px}
+.badge span{font-size:13.5px;color:var(--ink2)}
+.sec{padding:clamp(46px,7vw,86px) 0}
+.sec__h{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.sec__h h2{font-size:clamp(24px,3.3vw,38px);max-width:22em}
+.sec__h p{color:var(--ink2);max-width:44em;margin-top:8px}
+.g2,.g3,.g4{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.g2>*,.g3>*,.g4>*,.badges>*{min-width:0}
+.card{background:#fff;border-radius:22px;padding:24px;box-shadow:0 10px 26px rgba(29,36,51,.07);display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:19px}
+.card p{color:var(--ink2);font-size:15.5px}
+.card ul{margin:0;padding-left:18px;color:var(--ink2);font-size:15px;display:grid;gap:6px}
+.card--img{padding:0;overflow:hidden}
+.card--img img{width:100%;height:200px;object-fit:cover}
+.card--img div{padding:20px 22px 24px;display:grid;gap:8px}
+.emoji{width:46px;height:46px;border-radius:14px;background:#FFF3D6;display:grid;place-items:center;font-size:23px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:clamp(20px,4vw,44px);align-items:center}
+.split img{border-radius:24px;width:100%;height:clamp(230px,32vw,380px);object-fit:cover}
+.tick{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:11px}
+.tick li{position:relative;padding-left:32px;font-size:16px}
+.tick li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:#DFF3E4}
+.tick li::after{content:"";position:absolute;left:6px;top:8px;width:8px;height:5px;border-left:2px solid #1F8A46;border-bottom:2px solid #1F8A46;transform:rotate(-45deg)}
+
+.panel{background:#fff;border-radius:26px;padding:clamp(20px,3vw,34px);box-shadow:0 16px 40px rgba(29,36,51,.09)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:600 14.5px/1 'Inter';cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--sun)}
+.chip[aria-pressed="true"]{background:#FFF3D6;border-color:var(--sun);box-shadow:0 3px 0 #E9BE59}
+.van{margin-top:22px;background:#FFF9EC;border:2px dashed #E9D3A6;border-radius:18px;padding:16px 18px}
+.van__bar{height:18px;border-radius:999px;background:#EFE3D2;overflow:hidden;margin-top:10px}
+.van__bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#FFB703,#FF8A3D);transition:width .25s}
+.van__row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.van__row b{font-family:'Comfortaa',sans-serif;font-size:20px}
+.van__note{font-size:13.5px;color:var(--ink2);margin-top:8px}
+.verdict{margin-top:14px;border-radius:14px;padding:12px 16px;font-weight:600;font-size:15px;background:#DFF3E4;color:#14612F}
+.verdict[data-bad="1"]{background:#FFE4DC;color:#9C2A0C}
+.steps{counter-reset:s;display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;position:relative;padding:18px 20px 18px 62px;background:#fff;border-radius:18px;box-shadow:0 8px 20px rgba(29,36,51,.06);font-size:15.5px;color:var(--ink2)}
+.steps li b{display:block;color:var(--ink);font-size:16.5px;margin-bottom:3px;font-family:'Comfortaa',sans-serif}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--sun);color:#2A1F00;display:grid;place-items:center;font:700 15px/1 'Inter'}
+details{background:#fff;border-radius:16px;padding:0 20px;box-shadow:0 8px 20px rgba(29,36,51,.06);margin-bottom:10px}
+summary{cursor:pointer;padding:17px 0;font-weight:700;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--sun)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:var(--ink2);font-size:15.5px}
+.cta{background:linear-gradient(120deg,#FFB703,#FF8A3D);border-radius:28px;padding:clamp(26px,4vw,46px);color:#2A1F00;display:grid;gap:16px;justify-items:start}
+.cta h2{font-size:clamp(24px,3.4vw,36px);max-width:20em}
+.cta .btn{background:#fff;box-shadow:0 5px 0 rgba(0,0,0,.14)}
+.ft{background:#1D2433;color:#E8E0D3;margin-top:clamp(40px,6vw,80px);padding:44px 0 34px}
+.ft__in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:26px}
+.ft a{color:#E8E0D3;display:block;padding:5px 0;font-size:15px}
+.ft .mono{color:#A79C8B}
+.ft__end{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:16px;font-size:13px;color:#A79C8B;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:8px;gap:8px}
+.bar a{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:46px;border-radius:14px;font-weight:700;font-size:14px;background:#FFF3D6;color:#2A1F00}
+.bar a.b1{background:var(--sun)}
+.bar a.b2{background:#EEF4FB;color:#14456B}
+.drawer{position:fixed;inset:0;z-index:80;display:none;background:rgba(20,26,38,.55)}
+.drawer__in{background:#fff;width:min(340px,86vw);height:100%;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:4px}
+.drawer a{padding:12px 8px;border-radius:12px;font-weight:600;font-size:16px}
+.drawer a:hover{background:#FFF3D6}
+body.is-locked{overflow:hidden}
+[hidden]{display:none!important}
+@media (max-width:900px){
+ .nav{display:none}.burger{display:flex}
+ .badges{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:-40px}
+ .hdr__cta .tel{display:none}
+ .bar{display:flex}
+ body{padding-bottom:64px}
+}
+@media (max-width:520px){
+ .badges{grid-template-columns:1fr}
+ .logo b{font-size:18px}
+ .top__in{font-size:12px;gap:10px}
+ .top__r{gap:10px}
+ .hero{border-radius:0 0 24px 24px}
+}
+</style>
+</head><body>
+<div class="top"><div class="wrap top__in">
+<span class="mono">Мозырь · Гомельская обл.</span>
+<span class="mono">по всей РБ</span>
+<div class="top__r"><a href="viber://chat?number=%2B375297180888">Viber</a><a href="tg://resolve?phone=375297180888">Telegram</a><a class="tel" href="tel:+375297180888">+375 (29) 718-08-88</a></div>
+</div></div>
+<header class="hdr"><div class="wrap hdr__in">
+<a class="logo" href="index.html"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 8h11v9H2z" fill="#1D2433"/><path d="M13 11h4.5l3.5 3.4V17H13z" fill="#1D2433"/><circle cx="6.5" cy="18.5" r="1.9" fill="#FFB703" stroke="#1D2433" stroke-width="1.4"/><circle cx="17" cy="18.5" r="1.9" fill="#FFB703" stroke="#1D2433" stroke-width="1.4"/></svg></i><span><b>ГрузоЛёт</b><s>грузовое такси</s></span></a>
+<div class="hdr__cta">
+<a class="tel" href="tel:+375297180888">+375 (29) 718-08-88</a>
+<a class="btn btn--sm" href="kontakty.html">Заказать</a>
+<button class="burger" type="button" data-burger aria-label="Меню" aria-expanded="false"><span></span></button>
+</div></div>
+<nav class="nav" aria-label="Страницы"><div class="wrap nav__in"><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="pereezdy.html">Переезды</a><a href="gruzchiki.html">Грузчики</a><a href="musor.html">Вывоз мусора</a><a href="dostavka.html">Доставка</a><a href="avto.html">Машина</a><a href="ceny.html">Цены</a><a href="kontakty.html">Контакты</a></div></nav>
+</header>
+<main>
+<section class="sec"><div class="wrap"><div class="sec__h"><div><p class="mono">Документы</p><h1 style="margin-top:8px">Политика конфиденциальности</h1><p>Сайт не собирает данные через формы. Если вы звоните или пишете в мессенджер, мы используем ваш номер и сообщение только чтобы ответить и обсудить заказ.</p></div></div><div class="wrap"><div class="g2">
+<div class="card"><h3>Какие данные</h3><p>Номер телефона, имя, адреса подачи и доставки, описание груза — то, что вы сообщаете сами.</p></div>
+<div class="card"><h3>Зачем</h3><p>Чтобы рассчитать стоимость, выполнить заказ и связаться с вами по нему.</p></div>
+<div class="card"><h3>Кому передаём</h3><p>Никому, кроме случаев, прямо предусмотренных законом.</p></div>
+<div class="card"><h3>Сколько храним</h3><p>Пока нужен заказ и гарантийный срок, затем удаляем.</p></div>
+<div class="card"><h3>Ваши права</h3><p>Можно попросить удалить данные: позвоните или напишите в мессенджер.</p></div>
+<div class="card"><h3>Cookies</h3><p>Сайт не ставит рекламные cookies и не передаёт данные рекламным сетям.</p></div>
+</div></div></section></main>
+<footer class="ft"><div class="wrap"><div class="ft__in">
+<div><a class="logo" href="index.html" style="color:#fff"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 8h11v9H2z" fill="#1D2433"/><path d="M13 11h4.5l3.5 3.4V17H13z" fill="#1D2433"/><circle cx="6.5" cy="18.5" r="1.9" fill="#FFB703" stroke="#1D2433" stroke-width="1.4"/><circle cx="17" cy="18.5" r="1.9" fill="#FFB703" stroke="#1D2433" stroke-width="1.4"/></svg></i><span><b style="color:#fff">ГрузоЛёт</b><s style="color:#A79C8B">грузовое такси</s></span></a>
+<p class="mono" style="margin-top:14px">Мозырь · Гомельская обл.</p>
+<p class="mono" style="margin-top:6px">Работаем по всей РБ</p></div>
+<div><p class="mono">Связь</p><a href="tel:+375297180888" style="font-weight:700;font-size:19px">+375 (29) 718-08-88</a><a href="viber://chat?number=%2B375297180888">Viber</a><a href="tg://resolve?phone=375297180888">Telegram</a></div>
+<div><p class="mono">Услуги</p><a href="pereezdy.html">Квартирные и дачные переезды</a><a href="gruzchiki.html">Услуги грузчиков</a><a href="musor.html">Вывоз мусора и мебели</a><a href="dostavka.html">Доставка из магазина</a></div>
+<div><p class="mono">Страницы</p><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="pereezdy.html">Переезды</a><a href="gruzchiki.html">Грузчики</a><a href="musor.html">Вывоз мусора</a><a href="dostavka.html">Доставка</a><a href="avto.html">Машина</a><a href="ceny.html">Цены</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div>
+</div><div class="ft__end"><span>ООО «ГрузоЛёт» · УНП уточняется</span><span>Цены и свободные машины — по телефону</span></div></div></footer>
+<div class="bar"><a class="b1" href="tel:+375297180888">Позвонить</a><a class="b2" href="viber://chat?number=%2B375297180888">Viber</a><a class="b2" href="kontakty.html">Заказать</a></div>
+<div class="drawer" data-drawer><div class="drawer__in"><p class="mono">Меню</p><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="pereezdy.html">Переезды</a><a href="gruzchiki.html">Грузчики</a><a href="musor.html">Вывоз мусора</a><a href="dostavka.html">Доставка</a><a href="avto.html">Машина</a><a href="ceny.html">Цены</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a><a class="btn" style="margin-top:14px" href="tel:+375297180888">Позвонить +375 (29) 718-08-88</a></div></div>
+<script src="assets/js/main.js" defer></script>
+</body></html>
